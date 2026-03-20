@@ -1,0 +1,16 @@
+h1{
+    background-color: orange;
+    width: 500px;
+    border: 15px blue solid;
+    padding: 50px;
+}
+h2{
+    background-color: pink;
+    border: 8px rgb(6, 55, 97) solid;
+    padding: 20px;
+}
+p{
+    background-color: antiquewhite;
+    border: 10px solid red;
+    padding: 20px;
+}
